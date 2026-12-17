@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
-  "notes": "O programa abre pronto para analisar: só a tela de Aquisição, com o equipamento e a câmera conectados sozinhos e a regulagem do laboratório conferida antes de cada análise. Precisa do firmware PLACA8CH 6 na placa.",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.2.1/OS8CH_Setup_0.2.1.exe",
-  "sha256": "b6d12bd53799a7c69e365188989289b5dac8a45e4ff466899b63c950e6cf11e5"
+  "version": "0.2.2",
+  "notes": "Guarda só os grãos (uma amostra de 3 min passa de ~17 GB para algumas centenas de MB) e anota a luz certa em cada imagem mesmo quando a câmera descarta uma. Precisa do firmware PLACA8CH 6.",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.2.2/OS8CH_Setup_0.2.2.exe",
+  "sha256": "b5649be8b801e4bc487f79ad25ddabbe4c256bc2872edc3567f3ef455a46568e"
 }
