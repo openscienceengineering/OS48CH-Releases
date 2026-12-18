@@ -1,6 +1,6 @@
 {
-  "version": "0.2.3",
-  "notes": "O fim da análise ficou mais simples: a tela mostra só quantas imagens foram gravadas e onde, e uma janela de aviso aparece apenas quando algo impediu a análise.",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.2.3/OS8CH_Setup_0.2.3.exe",
-  "sha256": "462744716554ca8ea85eca51c8fcf95a54d1aa5b65ee0fc4c830dc4c3653aa9e"
+  "version": "0.2.4",
+  "notes": "As cores das imagens não se trocam mais por ruído no cabo da câmera, e o campo de imagens por segundo mostra o máximo real. Não precisa gravar firmware novo.",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.2.4/OS8CH_Setup_0.2.4.exe",
+  "sha256": "59e341b8d8bdbb481ca7a58403103112a98512386988b79b9f36b3a1586985c9"
 }
