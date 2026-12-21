@@ -1,6 +1,6 @@
 {
-  "version": "0.2.4",
-  "notes": "As cores das imagens não se trocam mais por ruído no cabo da câmera, e o campo de imagens por segundo mostra o máximo real. Não precisa gravar firmware novo.",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.2.4/OS8CH_Setup_0.2.4.exe",
-  "sha256": "59e341b8d8bdbb481ca7a58403103112a98512386988b79b9f36b3a1586985c9"
+  "version": "0.3.1",
+  "notes": "As cores das imagens ficam certas do início ao fim da amostra, mesmo com ruído no cabo da câmera. Esta versão precisa gravar o firmware 8 na placa (passo a passo em C:\\OS8CH\\firmware).",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.3.1/OS8CH_Setup_0.3.1.exe",
+  "sha256": "8f41e87f6218435df96cac0a6a393191959be2e99dde6dfa6a458ffdf9987cc3"
 }
