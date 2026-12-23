@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
-  "notes": "As cores das imagens ficam certas do início ao fim da amostra, mesmo com ruído no cabo da câmera. Esta versão precisa gravar o firmware 8 na placa (passo a passo em C:\\OS8CH\\firmware).",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.3.1/OS8CH_Setup_0.3.1.exe",
-  "sha256": "8f41e87f6218435df96cac0a6a393191959be2e99dde6dfa6a458ffdf9987cc3"
+  "version": "0.4.0",
+  "notes": "Agora dá para gravar o Branco e o ColorChecker pelo próprio programa: escolha o Tipo na aba Aquisição, com as esteiras paradas. Não precisa gravar firmware novo.",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.4.0/OS8CH_Setup_0.4.0.exe",
+  "sha256": "9e9dfe6fd5bb2fcd22ed525492e79a81c919e7b37c1ebb1d1784938d38945646"
 }
