@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "notes": "A tela mostra quantas imagens por segundo saem de verdade e quantas fotos cada grão recebe. Recomendado gravar também o firmware PLACA8CH 9 na placa (menu Iniciar, Gravar o firmware da placa).",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.5.0/OS8CH_Setup_0.5.0.exe",
-  "sha256": "f9c0a89d191737198859c2198b63d0f7159e158f83f7b04d99f39bead2ee37fb"
+  "version": "0.5.1",
+  "notes": "O Branco e o ColorChecker agora passam pela esteira, pelo tempo escolhido, com a imagem inteira. Recomendado o firmware PLACA8CH 9 na placa (menu Iniciar, Gravar o firmware da placa).",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.5.1/OS8CH_Setup_0.5.1.exe",
+  "sha256": "f8ffb3296f459491cb47ab1a54155fd2f383124965d5a9aaa8ec3d189bc36d1f"
 }
