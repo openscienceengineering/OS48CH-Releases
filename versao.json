@@ -1,6 +1,6 @@
 {
-  "version": "0.6.2",
-  "notes": "Se uma luz não acender, o programa descarta a foto escura e tira outra com a mesma cor, em vez de parar a aquisição. O firmware não muda.",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.6.2/OS8CH_Setup_0.6.2.exe",
-  "sha256": "7aa6d07e5ffa4504e4942266895a08ffcd2c2a52740d81f01a1678b6e932cac4"
+  "version": "0.6.3",
+  "notes": "Corrige a luz que às vezes não acendia. Depois de atualizar, grave o firmware PLACA8CH 11 na placa: veja \"Gravar o firmware da placa\" no menu Iniciar.",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.6.3/OS8CH_Setup_0.6.3.exe",
+  "sha256": "5edac3c911992224f0fede8f3afac152d666b3f76533b7700535976a6e27a408"
 }
