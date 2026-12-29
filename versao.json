@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "notes": "O programa confere a luz de cada foto e para se alguma falhar, em vez de trocar as cores. A equipe pode equilibrar o brilho de cada cor. Recomendado gravar o firmware PLACA8CH 10 na placa (menu Iniciar, Gravar o firmware da placa).",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.6.0/OS8CH_Setup_0.6.0.exe",
-  "sha256": "cafc56d28c1ce118d60b818bf36b4a8d7b3a04f40c92bea0ae9133974acc23d9"
+  "version": "0.6.1",
+  "notes": "Corrige a aquisição que parava com \"a imagem não chegou da câmera\" e a medida da luz (varredura). Se você fez a varredura na 0.6.0, faça de novo. O firmware não muda.",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.6.1/OS8CH_Setup_0.6.1.exe",
+  "sha256": "dc705f48ba7e799b9d11cd3187e7b6951dbc853fe5cec831dfa43ec7ed76f1c6"
 }
