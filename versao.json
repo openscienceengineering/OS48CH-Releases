@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "notes": "Corrige a aquisição que parava com \"a imagem não chegou da câmera\" e a medida da luz (varredura). Se você fez a varredura na 0.6.0, faça de novo. O firmware não muda.",
-  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.6.1/OS8CH_Setup_0.6.1.exe",
-  "sha256": "dc705f48ba7e799b9d11cd3187e7b6951dbc853fe5cec831dfa43ec7ed76f1c6"
+  "version": "0.6.2",
+  "notes": "Se uma luz não acender, o programa descarta a foto escura e tira outra com a mesma cor, em vez de parar a aquisição. O firmware não muda.",
+  "url": "https://github.com/openscienceengineering/OS48CH-Releases/releases/download/v0.6.2/OS8CH_Setup_0.6.2.exe",
+  "sha256": "7aa6d07e5ffa4504e4942266895a08ffcd2c2a52740d81f01a1678b6e932cac4"
 }
